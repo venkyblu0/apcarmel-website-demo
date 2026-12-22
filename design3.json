@@ -1,0 +1,38 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "login": false,
+  "steps": [
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/venkyblu0/apcarmel-website-demo/main/design3-theme.zip"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/venkyblu0/apcarmel-website-demo/main/apcarmel-content.zip"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "updateUserMeta",
+      "meta": {
+        "show_admin_bar_front": "false"
+      },
+      "userId": 1
+    }
+  ]
+}
